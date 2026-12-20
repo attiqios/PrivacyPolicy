@@ -2,271 +2,404 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy – TV Remote Universal Control</title>
-<meta name="description" content="Privacy Policy for TV Remote Universal Control, the iPhone and iPad universal remote and TV casting app.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy | PhotoKeep: Cleaner &amp; AI Photo</title>
+<meta name="description" content="How PhotoKeep: Cleaner &amp; AI Photo handles your photos, videos, contacts and other data.">
+<meta name="theme-color" content="#FFE3EA">
 <style>
-  /* Nocturne tokens, mirrored from the app's DesignKit palette (dark is the default, as in the app) */
-  :root{
-    --bg:#161826; --card:#232532; --text:#e9e9ed; --muted:#9397ab; --line:#33364a;
-    --accent:#9184d9; --accent2:#a7a1db; --accent-strong:#b5abfc; --soft:#2b2741; --ok:#7fcfa5; --okbg:#1d2e2d;
-    --grad1:#423a6a; --grad2:#5d5294; --grad3:#9184d9;
-    --shadow:0 10px 30px rgba(0,0,0,.4);
-  }
-  @media (prefers-color-scheme: light){
-    :root{
-      --bg:#f5f4ff; --card:#ffffff; --text:#2b2741; --muted:#75798c; --line:#e7e5fe;
-      --accent:#796cbf; --accent2:#5d5294; --accent-strong:#5d5294; --soft:#e7e5fe; --ok:#2f8f64; --okbg:#e3f5ec;
-      --shadow:0 10px 30px rgba(66,58,106,.12);
-    }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--text);
-    font:16px/1.7 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    -webkit-font-smoothing:antialiased}
-  a{color:var(--accent-strong);text-decoration:none} a:hover{text-decoration:underline}
+:root{
+  --pink:#FF5577; --orange:#FF7F50; --rose:#D42A52; --deep:#B81E45;
+  --tint:#FFF0F3; --blush:#FFE3EA; --line:#F8D3DC; --ink:#33141E; --body:#5A3A45; --paper:#FFFFFF;
+  --round:ui-rounded,"SF Pro Rounded","Poppins","Nunito",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--tint);color:var(--body);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+a{color:var(--deep);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--rose)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--round);color:var(--ink);line-height:1.2;text-wrap:balance;margin:0}
+strong{color:var(--ink)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left))}
 
-  .hero{background:linear-gradient(135deg,var(--grad1) 0%,var(--grad2) 55%,var(--grad3) 100%);color:#fff;
-    padding:72px 20px 110px;text-align:center;position:relative;overflow:hidden}
-  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
-  .hero::before{width:380px;height:380px;top:-140px;left:-100px}
-  .hero::after{width:300px;height:300px;bottom:-150px;right:-60px}
-  .hero-inner{position:relative;max-width:760px;margin:0 auto}
-  .logo{width:84px;height:84px;margin:0 auto 22px;border-radius:22px;background:rgba(255,255,255,.18);
-    display:flex;align-items:center;justify-content:center;backdrop-filter:blur(6px);
-    box-shadow:0 8px 24px rgba(0,0,0,.2)}
-  .logo svg{width:46px;height:46px}
-  .hero h1{margin:0 0 10px;font-size:clamp(28px,5vw,42px);line-height:1.15;letter-spacing:-.02em}
-  .hero p{margin:0;opacity:.92;font-size:17px}
-  .badge{display:inline-block;margin-top:22px;padding:7px 16px;border-radius:999px;
-    background:rgba(255,255,255,.18);font-size:13.5px;font-weight:600}
+header{background:
+  radial-gradient(60rem 30rem at 105% -20%,rgba(255,85,119,.42),transparent 65%),
+  radial-gradient(45rem 26rem at -10% 110%,rgba(255,127,80,.34),transparent 65%),
+  #FFE9EE;
+  padding:64px 0 72px}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
+.hero img{width:148px;height:148px;border-radius:33px;box-shadow:0 18px 40px rgba(212,42,82,.26);display:block}
+.app{font-family:var(--round);font-weight:700;color:var(--deep);margin:0 0 6px}
+h1{font-size:clamp(2.3rem,6vw,3.7rem);font-weight:800;letter-spacing:-.02em}
+.date{margin:12px 0 0}
 
-  .wrap{max-width:900px;margin:-64px auto 60px;padding:0 18px;position:relative}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;
-    box-shadow:var(--shadow);padding:34px clamp(20px,4vw,44px);margin-bottom:22px}
+.promise{background:var(--paper);border-radius:28px;padding:36px;margin-top:-36px;box-shadow:0 14px 44px rgba(184,30,69,.11)}
+.promise h2{font-size:1.65rem;margin-bottom:10px}
+.promise>p{max-width:68ch;margin:0 0 24px}
+.points{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 36px;list-style:none;margin:0;padding:0}
+.points li{padding-left:40px;position:relative}
+.points svg{position:absolute;left:0;top:2px;width:26px;height:26px}
+.points b{display:block;color:var(--ink);font-family:var(--round)}
 
-  .summary h2{margin-top:0}
-  .pills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
-  .pill{background:var(--soft);border-radius:14px;padding:14px 16px;font-weight:600;font-size:14.5px;
-    display:flex;gap:10px;align-items:flex-start}
-  .pill i{font-style:normal;color:var(--accent-strong);font-size:18px;line-height:1.3}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px;margin:56px auto 80px}
+nav{align-self:start;position:sticky;top:24px;max-height:calc(100vh - 48px);overflow:auto;font-size:.92rem}
+nav summary{font-family:var(--round);font-weight:700;color:var(--ink);cursor:pointer;padding:6px 0}
+nav ol{margin:6px 0 0;padding:0 0 0 1.7em}
+nav li{padding:4px 0}
+nav li::marker{color:var(--rose);font-variant-numeric:tabular-nums}
+nav a{color:var(--body);text-decoration:none}
+nav a:hover{color:var(--deep);text-decoration:underline}
 
-  nav.toc ol{columns:2;column-gap:32px;margin:12px 0 0;padding-left:22px}
-  nav.toc li{margin:5px 0;break-inside:avoid}
-  @media(max-width:620px){nav.toc ol{columns:1}}
+main section{scroll-margin-top:24px;padding-bottom:40px;margin-bottom:40px;border-bottom:1px solid var(--line)}
+main section:last-child{border:0;margin:0;padding:0}
+main h2{font-size:1.65rem;margin-bottom:14px}
+main h3{font-size:1.14rem;margin:28px 0 6px}
+main p{margin:0 0 14px;max-width:68ch}
+main ul,main ol{margin:0 0 14px;padding-left:1.3em;max-width:68ch}
+main li{margin-bottom:7px}
+main li::marker{color:var(--rose)}
+.note{background:linear-gradient(120deg,#FFE7DE,#FFDCE5);border-radius:20px;padding:20px 24px;margin:20px 0}
+.note p{color:var(--ink);margin:0;max-width:none}
+.note p+p{margin-top:10px}
 
-  h2{font-size:22px;letter-spacing:-.01em;margin:0 0 14px;display:flex;gap:12px;align-items:center}
-  h2 .num{flex:none;width:34px;height:34px;border-radius:10px;background:var(--soft);color:var(--accent-strong);
-    display:inline-flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
-  h3{font-size:17px;margin:24px 0 6px}
-  p{margin:10px 0} ul{padding-left:22px;margin:10px 0} li{margin:6px 0}
-  .muted{color:var(--muted)}
+table{width:100%;border-collapse:separate;border-spacing:0;background:var(--paper);border-radius:20px;overflow:hidden;margin:18px 0 20px;font-size:.94rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:14px 18px;border-bottom:1px solid var(--line)}
+tr:last-child>*{border-bottom:0}
+thead th{background:var(--blush);color:var(--ink);font-family:var(--round)}
+tbody th{color:var(--ink);width:24%}
 
-  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;border-radius:12px;overflow:hidden;
-    border:1px solid var(--line)}
-  th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
-  th{background:var(--soft);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
-  tr:last-child td{border-bottom:0}
-  .scroll{overflow-x:auto}
+.contact{background:var(--paper);border-radius:24px;padding:28px;margin-top:18px}
+.contact p:last-child{margin:0}
+.mail{display:inline-block;background:var(--rose);color:#fff;font-family:var(--round);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;max-width:100%}
+.mail:hover{background:var(--deep);color:#fff}
+footer{background:var(--blush);padding:28px 0;font-size:.92rem}
+footer p{margin:0}
 
-  .note{background:var(--soft);border-left:4px solid var(--accent);padding:14px 18px;border-radius:10px;margin:16px 0}
-  .contact{text-align:center;background:linear-gradient(135deg,var(--soft),var(--card))}
-  .btn{display:inline-block;margin-top:10px;padding:13px 26px;border-radius:12px;color:#fff;font-weight:700;
-    background:linear-gradient(135deg,var(--grad2),var(--grad3))}
-  .btn:hover{text-decoration:none;opacity:.92}
-  footer{text-align:center;color:var(--muted);font-size:13.5px;padding:0 20px 50px}
+@media (max-width:860px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:32px;margin:36px auto 56px}
+  nav{position:static;max-height:none;background:var(--paper);border-radius:20px;padding:12px 20px}
+}
+@media (max-width:620px){
+  header{padding:40px 0 64px}
+  .hero{grid-template-columns:1fr;gap:22px}
+  .hero img{width:104px;height:104px;border-radius:24px}
+  .promise{padding:26px 22px;border-radius:24px}
+  .points{grid-template-columns:1fr}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  table,tbody,tr,th,td{display:block;width:100%}
+  tbody th{width:100%;border:0;padding:16px 18px 2px;font-family:var(--round);font-size:1.02rem}
+  td{border:0;padding:4px 18px}
+  td::before{content:attr(data-l);display:block;font-size:.82rem;font-weight:600;color:var(--deep)}
+  tr{border-bottom:1px solid var(--line);padding-bottom:12px}
+  tr:last-child{border:0}
+  .mail{padding:13px 18px;font-size:.94rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body,header,footer{background:#fff}nav{display:none}.layout{display:block}.promise{box-shadow:none;margin:0}}
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <div class="hero-inner">
-    <div class="logo" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="7" y="2" width="10" height="20" rx="3"/><circle cx="12" cy="9" r="2.4"/>
-        <path d="M10 15h4M10 18h4"/>
-      </svg>
+<header>
+  <div class="wrap hero">
+    <img src="data:image/jpeg;base64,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" alt="PhotoKeep app icon" width="148" height="148">
+    <div>
+      <p class="app">PhotoKeep: Cleaner &amp; AI Photo</p>
+      <h1>Privacy Policy</h1>
+      <p class="date">Effective and last updated: December 20, 2026</p>
     </div>
-    <h1>Privacy Policy</h1>
-    <p>TV Remote Universal Control for iPhone &amp; iPad</p>
-    <span class="badge">Last updated: October 7, 2026</span>
   </div>
 </header>
 
-<main class="wrap">
-
-  <section class="card summary">
-    <h2>The short version</h2>
-    <p>TV Remote Universal Control turns your iPhone or iPad into a remote for your smart TV and lets you cast your photos, videos and music to it. Remote control and casting happen on your home Wi-Fi network, directly between your device and your TV.</p>
-    <div class="pills">
-      <div class="pill"><i>✓</i> No account or sign-up required</div>
-      <div class="pill"><i>✓</i> Your photos and videos are never uploaded</div>
-      <div class="pill"><i>✓</i> Anonymous analytics &amp; crash reports via Firebase</div>
-      <div class="pill"><i>✓</i> Ads shown by Google AdMob, with your consent where required</div>
-      <div class="pill"><i>✓</i> We never sell your personal data</div>
-      <div class="pill"><i>✓</i> Premium removes ads (if offered)</div>
-    </div>
-  </section>
-
-  <nav class="card toc">
-    <h2>Contents</h2>
-    <ol>
-      <li><a href="#intro">Introduction</a></li>
-      <li><a href="#collect">Information we collect</a></li>
-      <li><a href="#permissions">Permissions the app asks for</a></li>
-      <li><a href="#use">How information is used</a></li>
-      <li><a href="#casting">Casting your media</a></li>
-      <li><a href="#purchases">Purchases and subscriptions</a></li>
-      <li><a href="#diagnostics">Diagnostic logs</a></li>
-      <li><a href="#thirdparty">Third parties</a></li>
-      <li><a href="#storage">Storage and security</a></li>
-      <li><a href="#retention">Retention and deletion</a></li>
-      <li><a href="#children">Children’s privacy</a></li>
-      <li><a href="#rights">Your rights</a></li>
-      <li><a href="#changes">Changes to this policy</a></li>
-      <li><a href="#contact">Contact us</a></li>
-    </ol>
-  </nav>
-
-  <section class="card" id="intro">
-    <h2><span class="num">1</span>Introduction</h2>
-    <p>This Privacy Policy explains how <strong>TV Remote Universal Control</strong> (“the app”, “we”, “us”) handles information when you use it on iPhone or iPad. We built the app to work locally, so it needs very little information to do its job.</p>
-    <p>By using the app you agree to this policy. If you don’t agree, please don’t use the app.</p>
-  </section>
-
-  <section class="card" id="collect">
-    <h2><span class="num">2</span>Information we collect</h2>
-    <p><strong>We do not operate user accounts, and we do not ask for your name, email address, phone number or precise location.</strong> Information falls into two groups.</p>
-    <h3>A. Information that stays on your device</h3>
-    <p>The app keeps the following <em>on your device only</em> so that it can work:</p>
-    <div class="scroll">
-    <table>
-      <tr><th>Information</th><th>Why it’s needed</th><th>Where it’s stored</th></tr>
-      <tr><td>TV details: name, brand, IP address, port, and (when available) the TV’s network hardware address</td><td>To find, list and reconnect to your TVs, and to wake a TV with Wake-on-LAN</td><td>On your device (app storage)</td></tr>
-      <tr><td>Pairing tokens and certificates</td><td>To stay paired with your TV without asking you to pair again</td><td>On your device (iOS Keychain)</td></tr>
-      <tr><td>Remote commands you press</td><td>To send button presses, text and app-launch requests to your TV</td><td>Sent straight to your TV; not stored</td></tr>
-      <tr><td>App preferences</td><td>To remember your settings</td><td>On your device</td></tr>
-      <tr><td>Purchase status</td><td>To unlock premium features you bought</td><td>Managed by Apple (App Store)</td></tr>
-    </table>
-    </div>
-    <p>This information is not transmitted to us and we cannot see it.</p>
-
-    <h3>B. Information collected by our service providers</h3>
-    <p>To understand how the app is used, fix crashes and show ads, the app uses Google’s <strong>Firebase</strong> and <strong>Google AdMob</strong> services. These may collect the following automatically:</p>
-    <div class="scroll">
-    <table>
-      <tr><th>Data</th><th>Provider</th><th>Purpose</th></tr>
-      <tr><td>App interactions and usage events (screens viewed, features used)</td><td>Firebase Analytics</td><td>Analytics, improving the app</td></tr>
-      <tr><td>Crash logs and performance data (device model, OS version, app version, stack traces)</td><td>Firebase Crashlytics / Performance</td><td>Diagnosing and fixing bugs</td></tr>
-      <tr><td>Device identifiers: a Firebase app-instance ID and, if you allow tracking, the Apple Advertising Identifier (IDFA)</td><td>Firebase, Google AdMob</td><td>Analytics, ad delivery, measurement and fraud prevention</td></tr>
-      <tr><td>IP address and approximate (coarse) location derived from it</td><td>Firebase, Google AdMob</td><td>Delivering the service, regional ad serving</td></tr>
-      <tr><td>Ad interaction data (ads shown, taps, ad performance)</td><td>Google AdMob</td><td>Ad delivery and measurement</td></tr>
-      <tr><td>Purchase events</td><td>Firebase Analytics</td><td>Measuring which features users value</td></tr>
-    </table>
-    </div>
-    <p>This data does not include the names of your TVs, your cast photos or videos, voice audio, or the commands you send to your TV. It is processed by Google under its own terms; see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>, <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data from partner apps</a>.</p>
-  </section>
-
-  <section class="card" id="permissions">
-    <h2><span class="num">3</span>Permissions the app asks for</h2>
-    <p>The app asks for access only when a feature needs it. You can change any of these at any time in <em>iOS Settings → TV Remote Universal Control</em>.</p>
-    <h3>Local Network</h3>
-    <p>Required to discover TVs on your Wi-Fi (Bonjour/mDNS, SSDP and similar methods) and to send commands to them. Local-network traffic stays inside your home network.</p>
-    <h3>Photos</h3>
-    <p>Requested the first time you open the Photos or Videos casting screens, so you can choose media to show on your TV. The app reads the items you select to serve them to your TV over your local network. Photos are never uploaded to us.</p>
-    <h3>Microphone and Speech Recognition</h3>
-    <p>Used only when you tap the voice-input button, so you can dictate text to your TV. Speech is converted to text using Apple’s Speech framework, which may process audio on-device or through Apple’s servers depending on your device and language settings (see <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple’s Privacy Policy</a>). We never receive or store the audio or the transcript.</p>
-    <h3>App Tracking Transparency and Ad Consent</h3>
-    <p>Where required, the app first asks for permission to “track you across apps and websites owned by other companies”. If you choose <em>Ask App Not to Track</em>, the advertising identifier is not used and ads will be less personalized. Users in the EEA, UK and similar regions may also see a consent form (Google’s User Messaging Platform) where you can accept or manage ad and analytics choices. You can revisit your choice at any time in <em>iOS Settings → Privacy &amp; Security → Tracking</em> or from the privacy options in the app’s Settings, if shown.</p>
-    <h3>Notifications and Live Activities</h3>
-    <p>Used to show remote controls on your Lock Screen and Dynamic Island while a TV session is active. Widgets and Live Activities share a small status snapshot (which TV is active and the last command) between the app and its widget through an on-device App Group.</p>
-  </section>
-
-  <section class="card" id="use">
-    <h2><span class="num">4</span>How information is used</h2>
-    <ul>
-      <li>To discover, pair with and control your TVs.</li>
-      <li>To cast the photos, videos and music you choose.</li>
-      <li>To power widgets, Live Activities, Siri and Shortcuts.</li>
-      <li>To unlock premium features you have purchased.</li>
-      <li>To show clear error messages and keep the app stable.</li>
-      <li>To analyze usage and crashes (Firebase) so we can improve features and fix bugs.</li>
-      <li>To show ads (Google AdMob) that help keep the app affordable, and to measure ad performance.</li>
+<div class="wrap">
+  <div class="promise">
+    <h2>Your photos stay yours</h2>
+    <p>We do not save your photos or videos on any server of ours, and we do not sell them. No photo or video is sent to a third party, with one exception that you start yourself: the AI photo generator.</p>
+    <ul class="points">
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="13" fill="#FFDCE5"/><path d="M7.5 13.5l3.7 3.7 7.3-8" fill="none" stroke="#D42A52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Processed on your iPhone</b>Scanning, cleaning, recovery, editing and the vault all run on your device.</li>
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="13" fill="#FFDCE5"/><path d="M7.5 13.5l3.7 3.7 7.3-8" fill="none" stroke="#D42A52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><b>No account needed</b>We do not ask you to register or give us your name.</li>
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="13" fill="#FFDCE5"/><path d="M7.5 13.5l3.7 3.7 7.3-8" fill="none" stroke="#D42A52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><b>AI only when you ask</b>Only the photos you pick for an AI image go to Google Gemini, and only when you tap Generate.</li>
+      <li><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="13" fill="#FFDCE5"/><path d="M7.5 13.5l3.7 3.7 7.3-8" fill="none" stroke="#D42A52" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Contacts stay on the device</b>Contact backups are kept inside the app and are never uploaded to us.</li>
     </ul>
-    <p>We do <strong>not</strong> sell your personal data, and we do not build advertising profiles ourselves. Ad personalization, where enabled, is performed by Google and depends on your consent and device settings.</p>
-  </section>
+  </div>
 
-  <section class="card" id="casting">
-    <h2><span class="num">5</span>Casting your media</h2>
-    <p>When you cast, the app starts a small temporary web server on your phone and gives your TV a link to the selected item. The TV downloads the media <strong>directly from your phone over your local Wi-Fi</strong>. Nothing is uploaded to the internet or to our servers, and the server stops when you stop casting or close the app.</p>
-    <div class="note">Anyone connected to the same Wi-Fi network could technically reach a cast link while casting is active. Cast only on networks you trust, and avoid public Wi-Fi.</div>
-  </section>
+  <div class="layout">
+    <nav aria-label="Contents">
+      <details open>
+        <summary>Contents</summary>
+        <ol>
+          <li><a href="#about">About this policy</a></li>
+          <li><a href="#photos">Photos and videos</a></li>
+          <li><a href="#ai">AI photo generator</a></li>
+          <li><a href="#data">Other information</a></li>
+          <li><a href="#permissions">Permissions</a></li>
+          <li><a href="#services">Third-party services</a></li>
+          <li><a href="#firebase">Firebase</a></li>
+          <li><a href="#ads">Advertising and AdMob</a></li>
+          <li><a href="#purchases">Subscriptions</a></li>
+          <li><a href="#use">How we use information</a></li>
+          <li><a href="#sharing">When we share information</a></li>
+          <li><a href="#retention">Storage and deletion</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#children">Children</a></li>
+          <li><a href="#transfers">International transfers</a></li>
+          <li><a href="#rights">Your choices and rights</a></li>
+          <li><a href="#europe">EEA, UK and Switzerland</a></li>
+          <li><a href="#us">United States</a></li>
+          <li><a href="#changes">Changes to this policy</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ol>
+      </details>
+    </nav>
 
-  <section class="card" id="purchases">
-    <h2><span class="num">6</span>Purchases and subscriptions</h2>
-    <p>Premium features may be offered as an in-app purchase or subscription through Apple’s StoreKit. Payments are processed entirely by Apple. We never see or store your card or billing details; we only receive confirmation of whether a purchase is active. Manage or cancel subscriptions in <em>iOS Settings → your name → Subscriptions</em>.</p>
-  </section>
+    <main>
+      <section id="about">
+        <h2>1. About this policy</h2>
+        <p>This policy explains what information the iOS app <strong>PhotoKeep: Cleaner &amp; AI Photo</strong> (“PhotoKeep” or “the app”) handles, why, and what choices you have. “We”, “us” and “our” mean the developer of PhotoKeep, who is responsible for the personal data described here.</p>
+        <p>It covers every feature of the app: photo and video recovery, the duplicate and storage cleaner, the private vault, contact backup, the AI photo generator, and the built-in tools. It does not cover websites or services that we link to but do not run. Those have their own policies.</p>
+        <p>Where the law requires your consent, we ask for it separately. Using the app does not by itself count as that consent.</p>
+      </section>
 
-  <section class="card" id="diagnostics">
-    <h2><span class="num">7</span>Diagnostic logs</h2>
-    <p>Automatic crash reports are handled by Firebase Crashlytics, as described in section 2. Separately, to help troubleshoot connection problems, the app can keep a diagnostic log file on your device. These logs stay on your device. They are shared only if <strong>you</strong> choose to export them from <em>Settings → Diagnostics</em> and send them to us, for example when contacting support. Logs may include TV names and local IP addresses, so review them before sending. You can clear them at any time from the same screen.</p>
-  </section>
+      <section id="photos">
+        <h2>2. Photos and videos</h2>
+        <p>PhotoKeep needs access to your photo library to do its job. With your permission it reads photos, videos, and details such as size, date, album, and the location saved in an item.</p>
+        <h3>What happens on your device</h3>
+        <ul>
+          <li><strong>Cleaner.</strong> The app compares items to find duplicates, similar shots, screenshots, selfies, Live Photos and large videos. It saves the results as item identifiers, dates, sizes and digital fingerprints of files, so the next launch is faster. These saved results contain no pictures.</li>
+          <li><strong>Photo categories.</strong> Apple’s on-device image analysis sorts photos by what they show. This does not identify who is in a photo.</li>
+          <li><strong>Place names.</strong> If a video has a saved location, the app may send those coordinates, but not the video, to Apple to show the name of the place.</li>
+          <li><strong>Recovery.</strong> The app looks through items that iOS makes available to it. It cannot recover items that have been permanently erased from your device.</li>
+          <li><strong>Vault, backups and edits.</strong> When you add, back up or edit an item, the app keeps a copy in its own private storage on your device.</li>
+          <li><strong>Image tools.</strong> Background removal, collage, resizing, conversion, compression, document scanning, and QR and barcode tools work on your device.</li>
+        </ul>
+        <div class="note">
+          <p><strong>We do not store your photos or videos.</strong> We have no server that receives your library, and we cannot see, browse or download it. We do not use your photos for advertising or to train AI models.</p>
+          <p>The only feature that sends photos off your device to a third party is the AI photo generator, described in the next section.</p>
+        </div>
+        <p>If you use iCloud Photos, Apple may download originals to your device or sync deletions across your devices. If you share an item through the iOS share sheet, it goes to the app or person you choose.</p>
+      </section>
 
-  <section class="card" id="thirdparty">
-    <h2><span class="num">8</span>Third parties</h2>
-    <p>The app uses the following third-party services, each with its own privacy policy:</p>
-    <ul>
-      <li><strong>Google Firebase</strong> (Analytics, Crashlytics and related services): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
-      <li><strong>Google AdMob</strong> (advertising): <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a></li>
-      <li><strong>Apple</strong> (App Store purchases, optional iCloud device backup, Speech recognition): <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
-    </ul>
-    <p>Google may share data with its advertising partners, and ad partners may use the data they receive to show you ads. We do not sell your personal data to anyone. Your TV manufacturer’s software runs on your TV and is governed by that manufacturer’s own privacy policy.</p>
-    <p>We are an independent app and are not affiliated with or endorsed by any TV manufacturer.</p>
-  </section>
+      <section id="ai">
+        <h2>3. AI photo generator (Google Gemini)</h2>
+        <p>The Generate feature creates a new image from photos and a description you provide. It uses the <strong>Gemini API from Google</strong>, so this work happens on Google’s servers and not on your device. The feature is optional, and the rest of the app works without it.</p>
+        <h3>What is sent to Google when you tap Generate</h3>
+        <ul>
+          <li>The photos you selected for that image, as reduced-size copies</li>
+          <li>The description you wrote or dictated, and any names or tags you gave the photos</li>
+          <li>The previous AI image and your new instructions, if you ask for a change</li>
+          <li>Technical data needed for any internet request, such as your IP address</li>
+        </ul>
+        <p>The rest of your library is not sent. The request goes from your device directly to Google over an encrypted connection. We do not keep a copy of your photos, description or result. The result is saved to your photo library only if you choose to save it.</p>
+        <h3>What Google does with it</h3>
+        <p>Google handles this content under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. In summary:</p>
+        <ul>
+          <li>Google keeps prompts, related context and results for a limited time, currently stated as 55 days, to detect and prevent misuse. Authorized Google staff may review flagged content.</li>
+          <li>Under its paid service terms, Google does not use this content to improve its products.</li>
+          <li>Under its unpaid service terms, Google may use this content to improve its products and AI models, and human reviewers may read it. Google says the paid data-use terms apply to users in the EEA, the UK and Switzerland in either case.</li>
+        </ul>
+        <div class="note"><p><strong>Choose photos with care.</strong> Do not submit confidential or sensitive images, such as identity documents, medical images or intimate photos. If you do not want Google to process a photo, do not add it to the AI generator.</p></div>
+        <h3>Photos of other people</h3>
+        <p>Use photos of other people only if you have their permission. The app asks you to confirm this before it creates an image. Do not use photos of a child unless you are the parent or guardian, or have their permission. Do not create images that deceive, harass or harm anyone.</p>
+        <p>AI images are not real photographs and can be inaccurate. The app labels its results as AI-generated. You must be 18 or older to use this feature.</p>
+      </section>
 
-  <section class="card" id="storage">
-    <h2><span class="num">9</span>Storage and security</h2>
-    <ul>
-      <li>Pairing tokens are stored in the iOS Keychain.</li>
-      <li>Communication with TVs uses the encrypted protocol that each TV supports where available (for example TLS or secure WebSockets). Some TVs only offer unencrypted local protocols, in which case traffic stays on your local network.</li>
-      <li>We don’t keep your TV, photo or video data on our servers, so there is no central database of it that could be breached.</li>
-      <li>Data sent to Firebase and AdMob is transmitted over encrypted connections and protected by Google’s security practices.</li>
-    </ul>
-    <p>No method of electronic storage or transmission is 100% secure, but we take reasonable steps to protect the information the app handles.</p>
-  </section>
+      <section id="data">
+        <h2>4. Other information the app handles</h2>
+        <h3>Contacts</h3>
+        <p>If you use contact backup, the app reads names and phone numbers and keeps the backup on your device. It is not uploaded to us or to a third party.</p>
+        <h3>App lock</h3>
+        <p>Your PIN is kept in the iOS Keychain. Your security question and answer are kept in the app’s private storage. Face ID and Touch ID are handled by Apple: the app learns only whether the check succeeded and never receives your face or fingerprint data.</p>
+        <h3>Voice descriptions</h3>
+        <p>If you dictate a description for an AI image, Apple’s speech recognition turns your voice into text. Apple may process the audio on its servers. We do not record or keep the audio. The resulting text is sent to Google only if you tap Generate.</p>
+        <h3>Camera</h3>
+        <p>The camera is used to scan codes and documents. Images from it stay on your device unless you share them.</p>
+        <h3>Settings and app activity</h3>
+        <p>The app stores your preferences on your device, such as language, theme, subscription status, and the number of free AI images used.</p>
+        <h3>Internet tools</h3>
+        <p>The IP lookup and speed test tools contact outside services, which receive your IP address. IP lookup shows an approximate location based on an IP address. The app does not request your GPS location. The speed test sends blank test data, not your files.</p>
+        <h3>Messages to us</h3>
+        <p>If you email us, we receive your email address and whatever you include. Please do not attach private photos unless they are needed to solve your problem.</p>
+      </section>
 
-  <section class="card" id="retention">
-    <h2><span class="num">10</span>Retention and deletion</h2>
-    <p>Data stays on your device until you remove it. You can delete saved TVs inside the app at any time. <strong>Deleting the app removes its stored data</strong>, including saved devices and diagnostic logs. Keychain items may persist until you reinstall or reset your device, and can be overwritten when you pair again. Analytics and ad data held by Google is retained according to Google’s own retention settings (Firebase Analytics data is typically kept for up to 14 months).</p>
-  </section>
+      <section id="permissions">
+        <h2>5. Permissions</h2>
+        <p>iOS asks you before the app can use any of these. You can say no, or change your mind at any time in <strong>Settings › Apps › PhotoKeep</strong>. The related feature may then stop working.</p>
+        <table>
+          <thead><tr><th scope="col">Permission</th><th scope="col">Why it is used</th><th scope="col">Does the data leave your device?</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Photos</th><td data-l="Why it is used">To show, scan, clean, recover, edit and save photos and videos</td><td data-l="Does the data leave your device?">No, except photos you choose for an AI image, and a video’s saved coordinates, sent to Apple for place names</td></tr>
+            <tr><th scope="row">Camera</th><td data-l="Why it is used">To scan QR codes, barcodes and documents</td><td data-l="Does the data leave your device?">No</td></tr>
+            <tr><th scope="row">Contacts</th><td data-l="Why it is used">To show and back up your contacts</td><td data-l="Does the data leave your device?">No</td></tr>
+            <tr><th scope="row">Microphone and Speech Recognition</th><td data-l="Why it is used">To dictate a description for an AI image</td><td data-l="Does the data leave your device?">Audio may be processed by Apple</td></tr>
+            <tr><th scope="row">Face ID</th><td data-l="Why it is used">To unlock the app and protected areas</td><td data-l="Does the data leave your device?">No. Apple handles it on the device</td></tr>
+            <tr><th scope="row">Notifications</th><td data-l="Why it is used">To send reminders, if you allow them</td><td data-l="Does the data leave your device?">Reminders are currently scheduled on the device</td></tr>
+            <tr><th scope="row">Tracking</th><td data-l="Why it is used">For personalized ads, once ads are introduced</td><td data-l="Does the data leave your device?">Not currently requested. See section 8</td></tr>
+          </tbody>
+        </table>
+      </section>
 
-  <section class="card" id="children">
-    <h2><span class="num">11</span>Children’s privacy</h2>
-    <p>The app is not directed to children under 13 (or the minimum age in your region), and we do not knowingly collect personal information from them. Where we know a user is a child, we request non-personalized ads only. If you believe a child has provided us information, contact us and we will help resolve it.</p>
-  </section>
+      <section id="services">
+        <h2>6. Third-party services</h2>
+        <p>These services receive information only for the purpose shown. None of them receives your photo library.</p>
+        <table>
+          <thead><tr><th scope="col">Service</th><th scope="col">Purpose</th><th scope="col">Information involved</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Google Gemini API</th><td data-l="Purpose">Creates AI images when you ask</td><td data-l="Information involved">Photos you select, description, tags, IP address. <a href="https://ai.google.dev/gemini-api/terms">Terms</a></td></tr>
+            <tr><th scope="row">Apple</th><td data-l="Purpose">App Store purchases, update checks, speech recognition, maps, place names, iCloud</td><td data-l="Information involved">Purchase receipt, voice audio, map area, coordinates saved in a video, device and network data. <a href="https://www.apple.com/legal/privacy/">Privacy policy</a></td></tr>
+            <tr><th scope="row">Google Firebase</th><td data-l="Purpose">App infrastructure, reliability and usage insight</td><td data-l="Information involved">See section 7. <a href="https://firebase.google.com/support/privacy">Privacy information</a></td></tr>
+            <tr><th scope="row">Google AdMob</th><td data-l="Purpose">Advertising. Planned, not active yet</td><td data-l="Information involved">See section 8. <a href="https://policies.google.com/technologies/partner-sites">How Google uses data</a></td></tr>
+            <tr><th scope="row">ip-api.com</th><td data-l="Purpose">IP lookup tool</td><td data-l="Information involved">Your IP address and any IP address you look up, sent over an unencrypted connection. <a href="https://ip-api.com/docs/legal">Legal information</a></td></tr>
+            <tr><th scope="row">Google Drive and file.io</th><td data-l="Purpose">Download and upload speed test</td><td data-l="Information involved">IP address and blank test data</td></tr>
+          </tbody>
+        </table>
+      </section>
 
-  <section class="card" id="rights">
-    <h2><span class="num">12</span>Your rights</h2>
-    <p>Depending on where you live (for example the EEA, UK, or California), you may have rights to access, correct, delete or port your personal data, and to object to or restrict processing. You control on-device data directly, and you can limit analytics and ad data by declining tracking in iOS, using <em>Limit Ad Tracking</em> options, resetting your advertising identifier, or using the consent form where shown. Google also provides tools at <a href="https://myadcenter.google.com" target="_blank" rel="noopener">My Ad Center</a>. We receive only limited, non-identifying analytics data, but if you have a privacy request or question, email us and we’ll respond promptly. If you are in California, we do not “sell” personal information as defined by the CCPA; sharing of advertising identifiers for ads is governed by your tracking choice.</p>
-  </section>
+      <section id="firebase">
+        <h2>7. Firebase</h2>
+        <p>PhotoKeep uses Google Firebase as its app platform, and we are adding its services in stages. Depending on your app version, these may include analytics, crash reporting, push notifications and remote settings. They may process:</p>
+        <ul>
+          <li>App instance and installation identifiers, and a push notification token</li>
+          <li>Device model, iOS version, app version, language, and country or region</li>
+          <li>App events, such as screens opened and features used</li>
+          <li>Crash logs, performance data, and IP address</li>
+        </ul>
+        <p>We use this to keep the app working, fix crashes and understand which features are useful. <strong>We do not send your photos, videos, vault items, contacts, PIN or AI descriptions to Firebase.</strong></p>
+        <p>Where the law requires consent for analytics, we will ask before collecting this data. Google acts as our service provider for most Firebase services.</p>
+      </section>
 
-  <section class="card" id="changes">
-    <h2><span class="num">13</span>Changes to this policy</h2>
-    <p>We may update this policy as the app evolves, for example when we add features. The “Last updated” date at the top shows the latest revision. Significant changes will be highlighted in the app or in its App Store release notes.</p>
-  </section>
+      <section id="ads">
+        <h2>8. Advertising and AdMob</h2>
+        <div class="note"><p><strong>PhotoKeep does not show ads today.</strong> We plan to add Google AdMob in a future version. This section explains how it will work, and applies once ads appear in the app.</p></div>
+        <p>AdMob and its advertising partners may collect your IP address and approximate location based on it, device identifiers, device and app information, ad views and taps, and diagnostic data. They use this to show ads, limit how often you see them, measure results and prevent fraud.</p>
+        <ul>
+          <li><strong>Your permission comes first.</strong> The app will use Apple’s App Tracking Transparency prompt before accessing your device’s advertising identifier or tracking you across other companies’ apps and websites.</li>
+          <li><strong>You can say no.</strong> The app will still work, and you may see ads that are less relevant to you.</li>
+          <li><strong>EEA, UK and Switzerland.</strong> We will show a consent message before personalized ads are used, and give you a way to change your choice.</li>
+          <li><strong>Your content is off limits.</strong> We will not give advertisers your photos, videos, contacts, vault items or AI descriptions.</li>
+        </ul>
+        <p>You can change tracking permission in <strong>Settings › Privacy &amp; Security › Tracking</strong>, and manage Google’s ad personalization in <a href="https://myadcenter.google.com/">My Ad Center</a>.</p>
+      </section>
 
-  <section class="card contact" id="contact">
-    <h2 style="justify-content:center"><span class="num">14</span>Contact us</h2>
-    <p>Questions about this Privacy Policy or the app? We’re happy to help.</p>
-    <a class="btn" href="mailto:attiq.ios.developer@gmail.com?subject=TV%20Remote%20Universal%20Control%20Support">attiq.ios.developer@gmail.com</a>
-  </section>
+      <section id="purchases">
+        <h2>9. Subscriptions</h2>
+        <p>Premium features are sold as an auto-renewing subscription through Apple. Apple processes the payment. We never receive your card number or billing address.</p>
+        <p>The app sends your App Store receipt to Apple to check whether your subscription is active. The receipt contains product, transaction and expiry details. We do not keep it on a server.</p>
+        <p>Price, length and any free trial are shown before you buy. A subscription renews until you cancel it, at least 24 hours before the current period ends, in your Apple Account settings. Deleting the app does not cancel it.</p>
+      </section>
 
-</main>
+      <section id="use">
+        <h2>10. How we use information</h2>
+        <p>We use the information described in this policy to:</p>
+        <ul>
+          <li>Provide the features you choose to use</li>
+          <li>Check and restore subscriptions</li>
+          <li>Remember your settings and protect the app with your PIN or Face ID</li>
+          <li>Find and fix problems, prevent misuse and improve the app</li>
+          <li>Send reminders you have allowed</li>
+          <li>Answer your messages</li>
+          <li>Show and measure ads, once they are introduced</li>
+          <li>Meet legal obligations</li>
+        </ul>
+        <p>We do not use your information to make automated decisions that have legal or similarly significant effects on you.</p>
+      </section>
 
-<footer>
-  © 2026 TV Remote Universal Control. All trademarks belong to their respective owners.
-</footer>
+      <section id="sharing">
+        <h2>11. When we share information</h2>
+        <p>We do not sell your photos, videos or contacts, and we do not give them to data brokers. Information is shared only:</p>
+        <ul>
+          <li><strong>With the services in section 6</strong>, for the purposes listed there</li>
+          <li><strong>When you direct it</strong>, such as using the share sheet</li>
+          <li><strong>When the law requires it</strong>, or when needed to protect someone’s rights or safety. We cannot hand over photos or videos that we do not have</li>
+          <li><strong>In a business transfer</strong>, if the app is sold or merged. The new owner would have to respect this policy or tell you about changes</li>
+        </ul>
+      </section>
 
+      <section id="retention">
+        <h2>12. Storage and deletion</h2>
+        <table>
+          <thead><tr><th scope="col">Information</th><th scope="col">How long it is kept</th><th scope="col">How to delete it</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Vault items, backups and edits</th><td data-l="How long it is kept">On your device until you remove them</td><td data-l="How to delete it">Delete them in the app, or delete the app</td></tr>
+            <tr><th scope="row">Contact backup, settings and security answer</th><td data-l="How long it is kept">On your device while the app is installed</td><td data-l="How to delete it">Delete the app</td></tr>
+            <tr><th scope="row">PIN and free AI image count</th><td data-l="How long it is kept">In the iOS Keychain. They can remain after you delete the app</td><td data-l="How to delete it">Contact us for help, or erase the device</td></tr>
+            <tr><th scope="row">AI generator content</th><td data-l="How long it is kept">Not kept by us. Google keeps it for a limited time (section 3)</td><td data-l="How to delete it">Governed by Google’s terms</td></tr>
+            <tr><th scope="row">Firebase and ad data</th><td data-l="How long it is kept">Only as long as needed for the purposes above, under our settings and Google’s retention rules</td><td data-l="How to delete it">Contact us</td></tr>
+            <tr><th scope="row">Support emails</th><td data-l="How long it is kept">As long as needed to help you and meet legal duties</td><td data-l="How to delete it">Contact us</td></tr>
+          </tbody>
+        </table>
+        <div class="note"><p><strong>Before you delete the app,</strong> save anything you want from the vault back to Photos. Vault items and backups inside the app are removed with it, and we have no copy to restore.</p></div>
+        <p>If you back up your iPhone to iCloud or a computer, that backup may include the app’s data. Apple’s settings control those backups.</p>
+        <p>Photos you delete with the cleaner normally move to Recently Deleted in Apple Photos, where iOS keeps them for a limited time before erasing them.</p>
+      </section>
+
+      <section id="security">
+        <h2>13. Security</h2>
+        <p>Keeping your library on your device is our main protection. The app also relies on the iOS app sandbox, the iOS Keychain for your PIN, and optional PIN and Face ID locks. AI and purchase requests use encrypted connections. The IP lookup tool is an exception: its service is contacted over an unencrypted connection.</p>
+        <p>No method of storage or transmission is completely secure. Use a strong device passcode and keep iOS up to date. If a data breach affects you and the law requires notice, we will notify you and the authorities.</p>
+      </section>
+
+      <section id="children">
+        <h2>14. Children</h2>
+        <p>PhotoKeep is not directed to children under 13, or under the higher minimum age that applies in your country. We do not knowingly collect personal information from them. The AI photo generator is only for adults aged 18 and over.</p>
+        <p>If you believe a child has given us personal information, contact us and we will delete what we hold.</p>
+      </section>
+
+      <section id="transfers">
+        <h2>15. International transfers</h2>
+        <p>Google, Apple and other services in section 6 may process information in the United States and other countries, whose privacy laws may differ from yours. Where required, transfers rely on safeguards such as adequacy decisions or the European Commission’s Standard Contractual Clauses, as set out in those providers’ terms.</p>
+      </section>
+
+      <section id="rights">
+        <h2>16. Your choices and rights</h2>
+        <p>You control most of your data directly:</p>
+        <ul>
+          <li>Turn permissions on or off in iOS Settings</li>
+          <li>Limit the app to selected photos</li>
+          <li>Skip the AI generator and the internet tools</li>
+          <li>Delete items, or delete the app</li>
+        </ul>
+        <p>Depending on where you live, you may also have the right to access, correct, delete or receive a copy of your personal data, to object to or restrict its use, and to withdraw consent. Withdrawing consent does not affect earlier use.</p>
+        <p>To make a request, email <a href="mailto:attiq.ios.developer@gmail.com">attiq.ios.developer@gmail.com</a>. We may need to confirm your identity, and will reply within the time the law requires. There is no charge in most cases, and we will not treat you differently for asking.</p>
+        <p>Because your library and backups are only on your device, we cannot look them up, export them or delete them for you.</p>
+      </section>
+
+      <section id="europe">
+        <h2>17. EEA, UK and Switzerland</h2>
+        <p>Where the GDPR or similar law applies, we rely on these legal bases:</p>
+        <ul>
+          <li><strong>Contract:</strong> to provide the features you request and manage your subscription</li>
+          <li><strong>Consent:</strong> for device permissions, and for analytics and personalized ads where required</li>
+          <li><strong>Legitimate interests:</strong> to keep the app secure, fix faults and answer messages, where your rights do not override these interests</li>
+          <li><strong>Legal obligation:</strong> to comply with the law</li>
+        </ul>
+        <p>You have the rights listed in section 16. You can also complain to your local data protection authority. We would welcome the chance to help first.</p>
+      </section>
+
+      <section id="us">
+        <h2>18. United States</h2>
+        <p>Residents of California and other states with privacy laws may have the right to know about, access, correct, delete and receive a copy of their personal information, and to opt out of its sale, sharing or use for targeted advertising.</p>
+        <p>Depending on the features you use, the categories involved are identifiers (such as IP address), purchase information, app activity, approximate location from an IP address, location saved in a video, audio and images you submit, and support messages. The sources, purposes and recipients are described in sections 2 to 11.</p>
+        <p><strong>We do not currently sell personal information or share it for cross-context behavioral advertising.</strong> Once AdMob is active, personalized ads may count as “sharing” or “targeted advertising” under some state laws. You will be able to opt out by refusing tracking permission, or by emailing us.</p>
+        <p>We do not create face templates or voiceprints, and do not use sensitive personal information to infer characteristics about you. You may use an authorized agent to make a request, and may appeal a refusal by replying to our decision.</p>
+      </section>
+
+      <section id="changes">
+        <h2>19. Changes to this policy</h2>
+        <p>We may update this policy when the app or the law changes, including when ads are introduced. We will post the new version here and change the date at the top. If a change is significant, we will tell you in the app, and ask for your consent where the law requires it.</p>
+      </section>
+
+      <section id="contact">
+        <h2>20. Contact us</h2>
+        <p>Questions, requests and complaints about privacy are welcome.</p>
+        <div class="contact">
+          <p><a class="mail" href="mailto:attiq.ios.developer@gmail.com?subject=PhotoKeep%20Privacy">attiq.ios.developer@gmail.com</a></p>
+          <p>Please mention “PhotoKeep Privacy” in the subject.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<footer><div class="wrap"><p>© 2026 PhotoKeep: Cleaner &amp; AI Photo. All rights reserved.</p></div></footer>
 </body>
 </html>
