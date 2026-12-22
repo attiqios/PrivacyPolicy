@@ -3,270 +3,391 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy – TV Remote Universal Control</title>
-<meta name="description" content="Privacy Policy for TV Remote Universal Control, the iPhone and iPad universal remote and TV casting app.">
+<title>Privacy Policy | Cast TV</title>
+<meta name="description" content="How the Cast TV app for iPhone and iPad handles your information.">
 <style>
-  /* Nocturne tokens, mirrored from the app's DesignKit palette (dark is the default, as in the app) */
-  :root{
-    --bg:#161826; --card:#232532; --text:#e9e9ed; --muted:#9397ab; --line:#33364a;
-    --accent:#9184d9; --accent2:#a7a1db; --accent-strong:#b5abfc; --soft:#2b2741; --ok:#7fcfa5; --okbg:#1d2e2d;
-    --grad1:#423a6a; --grad2:#5d5294; --grad3:#9184d9;
-    --shadow:0 10px 30px rgba(0,0,0,.4);
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5fa; --glow: #ece6ff; --card: #ffffff; --ink: #111322; --muted: #4f5466;
+    --line: #ecedf3; --accent: #5b21b6; --inset: #f7f5fe;
+    --brand: linear-gradient(120deg, #5b21b6, #a21caf 55%, #e11d48);
+    --soft: linear-gradient(150deg, #ede6ff, #f5e9ff 50%, #ffe6ef);
+    --shadow: 0 10px 30px rgba(76, 29, 149, .07);
   }
-  @media (prefers-color-scheme: light){
-    :root{
-      --bg:#f5f4ff; --card:#ffffff; --text:#2b2741; --muted:#75798c; --line:#e7e5fe;
-      --accent:#796cbf; --accent2:#5d5294; --accent-strong:#5d5294; --soft:#e7e5fe; --ok:#2f8f64; --okbg:#e3f5ec;
-      --shadow:0 10px 30px rgba(66,58,106,.12);
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #11111b; --glow: #231a42; --card: #1b1b28; --ink: #f1f1f7; --muted: #b4b6c6;
+      --line: #313244; --accent: #c9b5ff; --inset: #232334;
+      --soft: linear-gradient(150deg, #2c2350, #35214a 50%, #401f35);
+      --shadow: none;
     }
   }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--text);
-    font:16px/1.7 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    -webkit-font-smoothing:antialiased}
-  a{color:var(--accent-strong);text-decoration:none} a:hover{text-decoration:underline}
-
-  .hero{background:linear-gradient(135deg,var(--grad1) 0%,var(--grad2) 55%,var(--grad3) 100%);color:#fff;
-    padding:72px 20px 110px;text-align:center;position:relative;overflow:hidden}
-  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
-  .hero::before{width:380px;height:380px;top:-140px;left:-100px}
-  .hero::after{width:300px;height:300px;bottom:-150px;right:-60px}
-  .hero-inner{position:relative;max-width:760px;margin:0 auto}
-  .logo{width:84px;height:84px;margin:0 auto 22px;border-radius:22px;background:rgba(255,255,255,.18);
-    display:flex;align-items:center;justify-content:center;backdrop-filter:blur(6px);
-    box-shadow:0 8px 24px rgba(0,0,0,.2)}
-  .logo svg{width:46px;height:46px}
-  .hero h1{margin:0 0 10px;font-size:clamp(28px,5vw,42px);line-height:1.15;letter-spacing:-.02em}
-  .hero p{margin:0;opacity:.92;font-size:17px}
-  .badge{display:inline-block;margin-top:22px;padding:7px 16px;border-radius:999px;
-    background:rgba(255,255,255,.18);font-size:13.5px;font-weight:600}
-
-  .wrap{max-width:900px;margin:-64px auto 60px;padding:0 18px;position:relative}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;
-    box-shadow:var(--shadow);padding:34px clamp(20px,4vw,44px);margin-bottom:22px}
-
-  .summary h2{margin-top:0}
-  .pills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
-  .pill{background:var(--soft);border-radius:14px;padding:14px 16px;font-weight:600;font-size:14.5px;
-    display:flex;gap:10px;align-items:flex-start}
-  .pill i{font-style:normal;color:var(--accent-strong);font-size:18px;line-height:1.3}
-
-  nav.toc ol{columns:2;column-gap:32px;margin:12px 0 0;padding-left:22px}
-  nav.toc li{margin:5px 0;break-inside:avoid}
-  @media(max-width:620px){nav.toc ol{columns:1}}
-
-  h2{font-size:22px;letter-spacing:-.01em;margin:0 0 14px;display:flex;gap:12px;align-items:center}
-  h2 .num{flex:none;width:34px;height:34px;border-radius:10px;background:var(--soft);color:var(--accent-strong);
-    display:inline-flex;align-items:center;justify-content:center;font-size:15px;font-weight:700}
-  h3{font-size:17px;margin:24px 0 6px}
-  p{margin:10px 0} ul{padding-left:22px;margin:10px 0} li{margin:6px 0}
-  .muted{color:var(--muted)}
-
-  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;border-radius:12px;overflow:hidden;
-    border:1px solid var(--line)}
-  th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
-  th{background:var(--soft);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
-  tr:last-child td{border-bottom:0}
-  .scroll{overflow-x:auto}
-
-  .note{background:var(--soft);border-left:4px solid var(--accent);padding:14px 18px;border-radius:10px;margin:16px 0}
-  .contact{text-align:center;background:linear-gradient(135deg,var(--soft),var(--card))}
-  .btn{display:inline-block;margin-top:10px;padding:13px 26px;border-radius:12px;color:#fff;font-weight:700;
-    background:linear-gradient(135deg,var(--grad2),var(--grad3))}
-  .btn:hover{text-decoration:none;opacity:.92}
-  footer{text-align:center;color:var(--muted);font-size:13.5px;padding:0 20px 50px}
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: var(--bg); }
+  body {
+    margin: 0; padding: 20px; color: var(--ink);
+    background: linear-gradient(var(--glow), var(--bg) 900px) no-repeat;
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  header, main, footer { max-width: 880px; margin: 0 auto; }
+  header {
+    position: relative; overflow: hidden; border-radius: 36px; padding: 64px 48px 56px; color: #fff;
+    background: var(--brand); box-shadow: 0 20px 48px rgba(124, 29, 160, .28);
+  }
+  /* Casting waves in the corner */
+  header::after {
+    content: ""; position: absolute; right: -190px; bottom: -190px; width: 380px; height: 380px; border-radius: 50%;
+    background: rgba(255, 255, 255, .12);
+    box-shadow: 0 0 0 55px rgba(255, 255, 255, .08), 0 0 0 110px rgba(255, 255, 255, .05);
+  }
+  header > div { position: relative; z-index: 1; }
+  header p { margin: 0; }
+  header .app { font-weight: 600; font-size: 19px; }
+  h1 { margin: 4px 0 14px; font-size: clamp(36px, 8vw, 58px); line-height: 1.1; letter-spacing: -0.025em; }
+  main { padding-top: 20px; }
+  .card, nav, .summary { border-radius: 28px; padding: 32px 36px; margin: 0 0 20px; }
+  .card, nav { background: var(--card); box-shadow: var(--shadow); }
+  .summary { background: var(--soft); }
+  .card { scroll-margin-top: 16px; }
+  .card > :last-child, .summary > :last-child { margin-bottom: 0; }
+  h2 { margin: 0 0 16px; font-size: 25px; line-height: 1.3; letter-spacing: -0.01em; text-wrap: balance; }
+  .card h2 { display: flex; align-items: center; gap: 14px; }
+  .num {
+    flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 14px;
+    background: var(--brand); color: #fff; font-size: 17px; letter-spacing: 0;
+  }
+  h3 { margin: 26px 0 8px; font-size: 18px; }
+  p, ul { margin: 0 0 16px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  li::marker { color: var(--accent); }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+  a:focus-visible, .table:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+  nav ol { columns: 2; column-gap: 32px; margin: 0; padding-left: 28px; font-size: 16px; }
+  nav li { break-inside: avoid; }
+  nav a { text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  .table { overflow-x: auto; margin: 0 0 20px; background: var(--inset); border-radius: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+  th, td { padding: 14px 18px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  thead th { color: var(--muted); }
+  tbody th { width: 25%; }
+  tbody tr:last-child > * { border-bottom: 0; }
+  address { font-style: normal; background: var(--brand); color: #fff; border-radius: 20px; padding: 22px 26px; }
+  address a { color: #fff; }
+  address a:focus-visible { outline-color: #fff; }
+  footer { padding: 12px 20px 28px; color: var(--muted); font-size: 15px; text-align: center; }
+  @media (max-width: 640px) {
+    body { padding: 12px; }
+    header { border-radius: 28px; padding: 44px 24px 40px; }
+    main { padding-top: 12px; }
+    .card, nav, .summary { border-radius: 24px; padding: 24px 20px; margin-bottom: 12px; }
+    h2 { font-size: 22px; }
+    nav ol { columns: 1; }
+    table, tbody, tr, tbody th, td { display: block; width: auto; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    tbody tr { padding: 14px 16px; border-bottom: 1px solid var(--line); }
+    tbody tr:last-child { border-bottom: 0; }
+    tbody th, td { padding: 0; border: 0; }
+    tbody th { font-size: 16px; margin-bottom: 4px; }
+    td:nth-child(3) { margin-top: 6px; color: var(--muted); }
+    td:nth-child(3)::before { content: "To remove: "; font-weight: 600; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  @media print {
+    nav, header::after { display: none; }
+    body, header, .card, .summary, address { background: none; color: #000; box-shadow: none; padding: 0; }
+    .num, address a { background: none; color: #000; }
+  }
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <div class="hero-inner">
-    <div class="logo" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="7" y="2" width="10" height="20" rx="3"/><circle cx="12" cy="9" r="2.4"/>
-        <path d="M10 15h4M10 18h4"/>
-      </svg>
-    </div>
+<header>
+  <div>
+    <p class="app">Cast TV</p>
     <h1>Privacy Policy</h1>
-    <p>TV Remote Universal Control for iPhone &amp; iPad</p>
-    <span class="badge">Last updated: October 7, 2026</span>
+    <p>Effective and last updated: <time datetime="2026-12-22">December 22, 2026</time></p>
   </div>
 </header>
 
-<main class="wrap">
-
-  <section class="card summary">
-    <h2>The short version</h2>
-    <p>TV Remote Universal Control turns your iPhone or iPad into a remote for your smart TV and lets you cast your photos, videos and music to it. Remote control and casting happen on your home Wi-Fi network, directly between your device and your TV.</p>
-    <div class="pills">
-      <div class="pill"><i>✓</i> No account or sign-up required</div>
-      <div class="pill"><i>✓</i> Your photos and videos are never uploaded</div>
-      <div class="pill"><i>✓</i> Anonymous analytics &amp; crash reports via Firebase</div>
-      <div class="pill"><i>✓</i> Ads shown by Google AdMob, with your consent where required</div>
-      <div class="pill"><i>✓</i> We never sell your personal data</div>
-      <div class="pill"><i>✓</i> Premium removes ads (if offered)</div>
-    </div>
+<main>
+  <section class="card" aria-label="Introduction">
+    <p>This Privacy Policy explains how the Cast TV mobile application for iPhone and iPad, including its widgets and screen broadcast extension (the “App”), handles information. “We”, “us” and “our” mean the developer of Cast TV. “You” means the person using the App.</p>
+    <p>Please read this policy before using the App. If you do not agree with it, please do not use the App.</p>
   </section>
 
-  <nav class="card toc">
-    <h2>Contents</h2>
+  <section class="summary" aria-labelledby="summary">
+    <h2 id="summary">The short version</h2>
+    <ul>
+      <li>You do not need an account, and we do not ask for your name, phone number or address.</li>
+      <li>We do not run servers that store your photos, videos, music, documents, camera picture, screen or browsing history. We never receive this content.</li>
+      <li>What you cast goes from your device to the TV you choose, over your own network.</li>
+      <li>Things the App remembers, such as paired TVs and recent casts, are saved on your device, not on our servers.</li>
+      <li>We do not sell your personal information for money, and we do not give your content to third parties.</li>
+      <li>We use Google Firebase for analytics, and we may show ads through Google AdMob. Google collects limited technical and usage data when these services run, as explained below.</li>
+    </ul>
+  </section>
+
+  <nav aria-labelledby="contents">
+    <h2 id="contents">Contents</h2>
     <ol>
-      <li><a href="#intro">Introduction</a></li>
-      <li><a href="#collect">Information we collect</a></li>
-      <li><a href="#permissions">Permissions the app asks for</a></li>
+      <li><a href="#content">Your content and casting</a></li>
+      <li><a href="#device">Information kept on your device</a></li>
+      <li><a href="#permissions">Device permissions</a></li>
+      <li><a href="#browser">Browser, links and playlists</a></li>
+      <li><a href="#firebase">Analytics (Google Firebase)</a></li>
+      <li><a href="#ads">Advertising (Google AdMob)</a></li>
+      <li><a href="#purchases">Subscriptions and payments</a></li>
       <li><a href="#use">How information is used</a></li>
-      <li><a href="#casting">Casting your media</a></li>
-      <li><a href="#purchases">Purchases and subscriptions</a></li>
-      <li><a href="#diagnostics">Diagnostic logs</a></li>
-      <li><a href="#thirdparty">Third parties</a></li>
-      <li><a href="#storage">Storage and security</a></li>
+      <li><a href="#sharing">When information is disclosed</a></li>
+      <li><a href="#legal-bases">Legal bases for processing</a></li>
       <li><a href="#retention">Retention and deletion</a></li>
+      <li><a href="#choices">Your choices and controls</a></li>
+      <li><a href="#europe">Rights in the EEA, UK and Switzerland</a></li>
+      <li><a href="#us">Rights in California and other US states</a></li>
+      <li><a href="#other-regions">Rights in other regions</a></li>
       <li><a href="#children">Children’s privacy</a></li>
-      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#transfers">International transfers</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#third-parties">Third-party services and links</a></li>
       <li><a href="#changes">Changes to this policy</a></li>
       <li><a href="#contact">Contact us</a></li>
     </ol>
   </nav>
 
-  <section class="card" id="intro">
-    <h2><span class="num">1</span>Introduction</h2>
-    <p>This Privacy Policy explains how <strong>TV Remote Universal Control</strong> (“the app”, “we”, “us”) handles information when you use it on iPhone or iPad. We built the app to work locally, so it needs very little information to do its job.</p>
-    <p>By using the app you agree to this policy. If you don’t agree, please don’t use the app.</p>
+  <section class="card" id="content">
+    <h2><span class="num">1</span> <span>Your content and casting</span></h2>
+    <p>The App lets you show photos, videos, music, documents, web media, your camera, a whiteboard or your screen on a TV, and control the TV as a remote.</p>
+    <ul>
+      <li><strong>Your content is sent only where you send it.</strong> When you cast something, your device streams it to the TV or receiver you selected. It does not pass through our servers.</li>
+      <li><strong>Screen mirroring starts only when you start it.</strong> While it is running, everything visible on your screen, including notifications and messages, can appear on the TV. Sound can be included too. We do not record or receive it.</li>
+      <li><strong>The TV is a separate product.</strong> Your TV, streaming device or its manufacturer may collect information under its own privacy policy, including about what is played on it.</li>
+    </ul>
   </section>
 
-  <section class="card" id="collect">
-    <h2><span class="num">2</span>Information we collect</h2>
-    <p><strong>We do not operate user accounts, and we do not ask for your name, email address, phone number or precise location.</strong> Information falls into two groups.</p>
-    <h3>A. Information that stays on your device</h3>
-    <p>The app keeps the following <em>on your device only</em> so that it can work:</p>
-    <div class="scroll">
-    <table>
-      <tr><th>Information</th><th>Why it’s needed</th><th>Where it’s stored</th></tr>
-      <tr><td>TV details: name, brand, IP address, port, and (when available) the TV’s network hardware address</td><td>To find, list and reconnect to your TVs, and to wake a TV with Wake-on-LAN</td><td>On your device (app storage)</td></tr>
-      <tr><td>Pairing tokens and certificates</td><td>To stay paired with your TV without asking you to pair again</td><td>On your device (iOS Keychain)</td></tr>
-      <tr><td>Remote commands you press</td><td>To send button presses, text and app-launch requests to your TV</td><td>Sent straight to your TV; not stored</td></tr>
-      <tr><td>App preferences</td><td>To remember your settings</td><td>On your device</td></tr>
-      <tr><td>Purchase status</td><td>To unlock premium features you bought</td><td>Managed by Apple (App Store)</td></tr>
-    </table>
+  <section class="card" id="device">
+    <h2><span class="num">2</span> <span>Information kept on your device</span></h2>
+    <p>To work properly, the App saves some information in its own storage on your device. <strong>We cannot see it, and it is not sent to us.</strong></p>
+    <div class="table" tabindex="0" role="region" aria-label="Information kept on your device">
+      <table>
+        <thead><tr><th scope="col">Information</th><th scope="col">Why it is kept</th><th scope="col">How to remove it</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Paired TVs</th><td>TV names, network addresses and pairing keys, so you can reconnect without pairing again. Pairing keys are kept in the Apple Keychain.</td><td>Remove the TV in the App</td></tr>
+          <tr><th scope="row">Recent casts</th><td>Titles, links or photo library references, TV name and date, so you can cast again.</td><td>Tap Clear next to Recents</td></tr>
+          <tr><th scope="row">Browser bookmarks and history</th><td>Page titles, addresses and visit dates, for quick access.</td><td>Remove single items or clear history in the browser</td></tr>
+          <tr><th scope="row">Website cookies and cache</th><td>Saved by websites you open in the built-in browser, for example to keep you signed in.</td><td>Delete the App</td></tr>
+          <tr><th scope="row">Files you add</th><td>Copies of documents and audio you import, so they stay available.</td><td>Remove the file in the App</td></tr>
+          <tr><th scope="row">IPTV playlists</th><td>Playlist addresses and channel lists you add.</td><td>Remove the playlist in the App</td></tr>
+          <tr><th scope="row">Settings and subscription status</th><td>Your preferences and whether a subscription is active.</td><td>Delete the App</td></tr>
+          <tr><th scope="row">Diagnostic log</th><td>A size-limited technical log of app activity, which can include device model, system version, TV names, network addresses, media links and errors. It reaches us only if you choose to send it.</td><td>Delete the App</td></tr>
+          <tr><th scope="row">Temporary files</th><td>Converted or prepared copies of media while casting.</td><td>Cleared by the App or iOS, or by deleting the App</td></tr>
+        </tbody>
+      </table>
     </div>
-    <p>This information is not transmitted to us and we cannot see it.</p>
-
-    <h3>B. Information collected by our service providers</h3>
-    <p>To understand how the app is used, fix crashes and show ads, the app uses Google’s <strong>Firebase</strong> and <strong>Google AdMob</strong> services. These may collect the following automatically:</p>
-    <div class="scroll">
-    <table>
-      <tr><th>Data</th><th>Provider</th><th>Purpose</th></tr>
-      <tr><td>App interactions and usage events (screens viewed, features used)</td><td>Firebase Analytics</td><td>Analytics, improving the app</td></tr>
-      <tr><td>Crash logs and performance data (device model, OS version, app version, stack traces)</td><td>Firebase Crashlytics / Performance</td><td>Diagnosing and fixing bugs</td></tr>
-      <tr><td>Device identifiers: a Firebase app-instance ID and, if you allow tracking, the Apple Advertising Identifier (IDFA)</td><td>Firebase, Google AdMob</td><td>Analytics, ad delivery, measurement and fraud prevention</td></tr>
-      <tr><td>IP address and approximate (coarse) location derived from it</td><td>Firebase, Google AdMob</td><td>Delivering the service, regional ad serving</td></tr>
-      <tr><td>Ad interaction data (ads shown, taps, ad performance)</td><td>Google AdMob</td><td>Ad delivery and measurement</td></tr>
-      <tr><td>Purchase events</td><td>Firebase Analytics</td><td>Measuring which features users value</td></tr>
-    </table>
-    </div>
-    <p>This data does not include the names of your TVs, your cast photos or videos, voice audio, or the commands you send to your TV. It is processed by Google under its own terms; see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>, <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data from partner apps</a>.</p>
+    <p>If you use iCloud or computer backups, some of this information may be included in your device backup. Apple handles those backups, not us.</p>
   </section>
 
   <section class="card" id="permissions">
-    <h2><span class="num">3</span>Permissions the app asks for</h2>
-    <p>The app asks for access only when a feature needs it. You can change any of these at any time in <em>iOS Settings → TV Remote Universal Control</em>.</p>
-    <h3>Local Network</h3>
-    <p>Required to discover TVs on your Wi-Fi (Bonjour/mDNS, SSDP and similar methods) and to send commands to them. Local-network traffic stays inside your home network.</p>
-    <h3>Photos</h3>
-    <p>Requested the first time you open the Photos or Videos casting screens, so you can choose media to show on your TV. The app reads the items you select to serve them to your TV over your local network. Photos are never uploaded to us.</p>
-    <h3>Microphone and Speech Recognition</h3>
-    <p>Used only when you tap the voice-input button, so you can dictate text to your TV. Speech is converted to text using Apple’s Speech framework, which may process audio on-device or through Apple’s servers depending on your device and language settings (see <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple’s Privacy Policy</a>). We never receive or store the audio or the transcript.</p>
-    <h3>App Tracking Transparency and Ad Consent</h3>
-    <p>Where required, the app first asks for permission to “track you across apps and websites owned by other companies”. If you choose <em>Ask App Not to Track</em>, the advertising identifier is not used and ads will be less personalized. Users in the EEA, UK and similar regions may also see a consent form (Google’s User Messaging Platform) where you can accept or manage ad and analytics choices. You can revisit your choice at any time in <em>iOS Settings → Privacy &amp; Security → Tracking</em> or from the privacy options in the app’s Settings, if shown.</p>
-    <h3>Notifications and Live Activities</h3>
-    <p>Used to show remote controls on your Lock Screen and Dynamic Island while a TV session is active. Widgets and Live Activities share a small status snapshot (which TV is active and the last command) between the app and its widget through an on-device App Group.</p>
+    <h2><span class="num">3</span> <span>Device permissions</span></h2>
+    <p>iOS asks for your permission before the App can use the features below. Each one is optional, but the related feature will not work without it. You can change your choices in the iOS Settings app at any time.</p>
+    <div class="table" tabindex="0" role="region" aria-label="Device permissions">
+      <table>
+        <thead><tr><th scope="col">Permission</th><th scope="col">What it is used for</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Local Network</th><td>Finding, connecting to, casting to and controlling TVs on your network.</td></tr>
+          <tr><th scope="row">Photos</th><td>Showing your photos, videos and albums so you can choose what to cast. You can allow all photos or only selected ones.</td></tr>
+          <tr><th scope="row">Camera</th><td>Showing a live camera picture on your TV while you use the camera feature.</td></tr>
+          <tr><th scope="row">Microphone</th><td>Sending sound with the live camera, and dictating text to your TV.</td></tr>
+          <tr><th scope="row">Speech Recognition</th><td>Turning your speech into text for your TV. Apple provides this service, and <strong>your voice audio may be sent to Apple</strong> to be processed. We do not receive or store the audio.</td></tr>
+          <tr><th scope="row">Tracking</th><td>Requested only if we show ads that need it. See <a href="#ads">Advertising</a>.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The App does not request access to your precise location, contacts, calendar or health data.</p>
   </section>
 
-  <section class="card" id="use">
-    <h2><span class="num">4</span>How information is used</h2>
+  <section class="card" id="browser">
+    <h2><span class="num">4</span> <span>Browser, links and playlists</span></h2>
+    <p>When you open a website, cast a link or load a playlist, your device connects directly to that website or provider. Like any browser, it shares standard information such as your IP address, device and browser type, and cookies set by that site.</p>
+    <p>Words you type in the browser’s address bar that are not a web address are sent to the search engine DuckDuckGo to show results. Websites and search engines handle your information under their own privacy policies. We do not receive your browsing history or searches.</p>
+  </section>
+
+  <section class="card" id="firebase">
+    <h2><span class="num">5</span> <span>Analytics (Google Firebase)</span></h2>
+    <p>We use Google Firebase, provided by Google LLC and its affiliates, to understand how the App is used, find problems and manage features. Depending on the version of the App you use, this can include:</p>
     <ul>
-      <li>To discover, pair with and control your TVs.</li>
-      <li>To cast the photos, videos and music you choose.</li>
-      <li>To power widgets, Live Activities, Siri and Shortcuts.</li>
-      <li>To unlock premium features you have purchased.</li>
-      <li>To show clear error messages and keep the app stable.</li>
-      <li>To analyze usage and crashes (Firebase) so we can improve features and fix bugs.</li>
-      <li>To show ads (Google AdMob) that help keep the app affordable, and to measure ad performance.</li>
+      <li><strong>Google Analytics for Firebase</strong>, for usage statistics such as app opens, sessions, screens viewed and features used.</li>
+      <li><strong>Firebase Crashlytics</strong>, for crash reports and technical details about errors.</li>
+      <li><strong>Firebase Remote Config</strong>, to turn features on or off without an app update.</li>
     </ul>
-    <p>We do <strong>not</strong> sell your personal data, and we do not build advertising profiles ourselves. Ad personalization, where enabled, is performed by Google and depends on your consent and device settings.</p>
+    <h3>Information Firebase may collect</h3>
+    <ul>
+      <li>App instance and installation identifiers, which are random identifiers for a copy of the App</li>
+      <li>Device model, operating system version, language and app version</li>
+      <li>App activity, session length, and purchase or subscription events</li>
+      <li>Approximate location, such as country or city, derived from your IP address</li>
+      <li>Crash data, such as the state of the App and device when an error happened</li>
+      <li>The device advertising identifier (IDFA), only if you allow tracking in iOS</li>
+    </ul>
+    <p>We do not send your photos, videos, documents, camera picture, voice, screen content or browsing history to Firebase, and we do not use Firebase to identify you by name.</p>
+    <p>Learn more: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>, and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
   </section>
 
-  <section class="card" id="casting">
-    <h2><span class="num">5</span>Casting your media</h2>
-    <p>When you cast, the app starts a small temporary web server on your phone and gives your TV a link to the selected item. The TV downloads the media <strong>directly from your phone over your local Wi-Fi</strong>. Nothing is uploaded to the internet or to our servers, and the server stops when you stop casting or close the app.</p>
-    <div class="note">Anyone connected to the same Wi-Fi network could technically reach a cast link while casting is active. Cast only on networks you trust, and avoid public Wi-Fi.</div>
+  <section class="card" id="ads">
+    <h2><span class="num">6</span> <span>Advertising (Google AdMob)</span></h2>
+    <p>The App may show ads provided by Google AdMob. Ads may not be present in every version of the App. This section applies whenever ads are shown.</p>
+    <h3>Information AdMob may collect</h3>
+    <ul>
+      <li>IP address, which may be used to estimate your general location</li>
+      <li>Device identifiers, including the IDFA if you allow tracking</li>
+      <li>Ads you see, tap or interact with, and other product interactions</li>
+      <li>Device information and diagnostic data, such as performance and crash information</li>
+    </ul>
+    <p>Google and its advertising partners use this information to deliver ads, limit how often you see them, measure results, prevent fraud and, where permitted, personalize ads based on your interests.</p>
+    <h3>Your ad choices</h3>
+    <ul>
+      <li><strong>Tracking permission.</strong> If the App needs to track you across other companies’ apps and websites, it will first ask through Apple’s App Tracking Transparency prompt. If you decline, the App cannot access your IDFA. You may still see ads, but they may be less relevant.</li>
+      <li><strong>Consent in the EEA, UK and Switzerland.</strong> Where the law requires it, we will ask for your consent before personalized ads are shown, and you will be able to change your choice.</li>
+      <li><strong>Google settings.</strong> You can manage ad personalization in <a href="https://myadcenter.google.com/">Google My Ad Center</a>.</li>
+    </ul>
+    <p>Learn more about <a href="https://policies.google.com/technologies/ads">how Google uses information in advertising</a>. We do not give AdMob the content you cast.</p>
   </section>
 
   <section class="card" id="purchases">
-    <h2><span class="num">6</span>Purchases and subscriptions</h2>
-    <p>Premium features may be offered as an in-app purchase or subscription through Apple’s StoreKit. Payments are processed entirely by Apple. We never see or store your card or billing details; we only receive confirmation of whether a purchase is active. Manage or cancel subscriptions in <em>iOS Settings → your name → Subscriptions</em>.</p>
+    <h2><span class="num">7</span> <span>Subscriptions and payments</span></h2>
+    <p>If the App offers subscriptions, Apple processes all payments through your Apple Account. We never receive your card number or billing details. The App uses the App Store receipt on your device, which it checks with Apple, to confirm whether your subscription is active. We may see purchase and sales reports from Apple that do not directly identify you.</p>
+    <p>You can manage or cancel a subscription in your Apple Account settings. See the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
   </section>
 
-  <section class="card" id="diagnostics">
-    <h2><span class="num">7</span>Diagnostic logs</h2>
-    <p>Automatic crash reports are handled by Firebase Crashlytics, as described in section 2. Separately, to help troubleshoot connection problems, the app can keep a diagnostic log file on your device. These logs stay on your device. They are shared only if <strong>you</strong> choose to export them from <em>Settings → Diagnostics</em> and send them to us, for example when contacting support. Logs may include TV names and local IP addresses, so review them before sending. You can clear them at any time from the same screen.</p>
-  </section>
-
-  <section class="card" id="thirdparty">
-    <h2><span class="num">8</span>Third parties</h2>
-    <p>The app uses the following third-party services, each with its own privacy policy:</p>
+  <section class="card" id="use">
+    <h2><span class="num">8</span> <span>How information is used</span></h2>
+    <p>Information described in this policy is used to:</p>
     <ul>
-      <li><strong>Google Firebase</strong> (Analytics, Crashlytics and related services): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
-      <li><strong>Google AdMob</strong> (advertising): <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a></li>
-      <li><strong>Apple</strong> (App Store purchases, optional iCloud device backup, Speech recognition): <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
+      <li>Provide the App’s features, such as finding TVs, casting, mirroring and remote control</li>
+      <li>Remember your settings and recent activity on your device</li>
+      <li>Understand overall usage, and fix crashes and other problems</li>
+      <li>Confirm subscriptions and restore purchases</li>
+      <li>Show and measure ads, where ads are present</li>
+      <li>Answer your messages and support requests</li>
+      <li>Prevent fraud and misuse, and meet legal obligations</li>
     </ul>
-    <p>Google may share data with its advertising partners, and ad partners may use the data they receive to show you ads. We do not sell your personal data to anyone. Your TV manufacturer’s software runs on your TV and is governed by that manufacturer’s own privacy policy.</p>
-    <p>We are an independent app and are not affiliated with or endorsed by any TV manufacturer.</p>
+    <p>We do not use your information for automated decisions that have legal or similarly significant effects on you.</p>
   </section>
 
-  <section class="card" id="storage">
-    <h2><span class="num">9</span>Storage and security</h2>
+  <section class="card" id="sharing">
+    <h2><span class="num">9</span> <span>When information is disclosed</span></h2>
+    <p>We do not sell your personal information for money, and we do not disclose your personal content to third parties. Information is disclosed only in these situations:</p>
     <ul>
-      <li>Pairing tokens are stored in the iOS Keychain.</li>
-      <li>Communication with TVs uses the encrypted protocol that each TV supports where available (for example TLS or secure WebSockets). Some TVs only offer unencrypted local protocols, in which case traffic stays on your local network.</li>
-      <li>We don’t keep your TV, photo or video data on our servers, so there is no central database of it that could be breached.</li>
-      <li>Data sent to Firebase and AdMob is transmitted over encrypted connections and protected by Google’s security practices.</li>
+      <li><strong>At your direction,</strong> to the TVs, websites and playlist providers you choose to connect to.</li>
+      <li><strong>Google,</strong> which collects the limited data described above through Firebase and, where ads are shown, AdMob.</li>
+      <li><strong>Apple,</strong> for payments, speech recognition and other iOS services.</li>
+      <li><strong>Legal reasons,</strong> if we hold relevant information and must disclose it to comply with the law or a valid legal request, or to protect the rights and safety of our users, the public or ourselves.</li>
+      <li><strong>Business transfer,</strong> if the App is sold or transferred. Any information we hold may pass to the new owner, who must continue to protect it in line with this policy.</li>
     </ul>
-    <p>No method of electronic storage or transmission is 100% secure, but we take reasonable steps to protect the information the app handles.</p>
+  </section>
+
+  <section class="card" id="legal-bases">
+    <h2><span class="num">10</span> <span>Legal bases for processing</span></h2>
+    <p>If you are in the European Economic Area (EEA), the United Kingdom or Switzerland, personal data is processed on these legal bases:</p>
+    <ul>
+      <li><strong>Performance of a contract:</strong> to provide the features and subscriptions you ask for.</li>
+      <li><strong>Consent:</strong> for device permissions, for personalized ads, and for analytics or access to device identifiers where the law requires consent. You can withdraw consent at any time. This does not affect processing that already took place.</li>
+      <li><strong>Legitimate interests:</strong> to keep the App secure and reliable, fix errors, and answer your messages, where your rights do not override these interests.</li>
+      <li><strong>Legal obligation:</strong> where we must process information to comply with the law.</li>
+    </ul>
   </section>
 
   <section class="card" id="retention">
-    <h2><span class="num">10</span>Retention and deletion</h2>
-    <p>Data stays on your device until you remove it. You can delete saved TVs inside the app at any time. <strong>Deleting the app removes its stored data</strong>, including saved devices and diagnostic logs. Keychain items may persist until you reinstall or reset your device, and can be overwritten when you pair again. Analytics and ad data held by Google is retained according to Google’s own retention settings (Firebase Analytics data is typically kept for up to 14 months).</p>
+    <h2><span class="num">11</span> <span>Retention and deletion</span></h2>
+    <ul>
+      <li><strong>On your device:</strong> information stays until you remove it in the App or delete the App. iOS may keep pairing keys in the Keychain after the App is deleted, so remove your paired TVs in the App first if you want these erased.</li>
+      <li><strong>Firebase and AdMob:</strong> Google keeps data for the periods set out in its own policies and in the settings available to us. Combined statistics that do not identify you may be kept longer.</li>
+      <li><strong>Emails to us:</strong> we keep messages only as long as needed to help you, keep necessary records and meet legal obligations. You can ask us to delete them.</li>
+    </ul>
+    <p>To request deletion of information connected with your use of the App, email <a href="mailto:attiq.ios.developer@gmail.com?subject=Cast%20TV%20privacy%20request">attiq.ios.developer@gmail.com</a>. Because the App has no accounts, we may not be able to link analytics data to you without more information from you.</p>
+  </section>
+
+  <section class="card" id="choices">
+    <h2><span class="num">12</span> <span>Your choices and controls</span></h2>
+    <ul>
+      <li>Change permissions in the iOS Settings app, under the App’s name.</li>
+      <li>Manage tracking in iOS Settings, under Privacy &amp; Security, then Tracking.</li>
+      <li>Clear recent casts and browser history, and remove files, playlists and TVs in the App.</li>
+      <li>Stop mirroring or the camera at any time.</li>
+      <li>Delete the App to stop all further collection through it.</li>
+    </ul>
+    <p>The App does not respond to browser “Do Not Track” signals, because there is no common standard for them.</p>
+  </section>
+
+  <section class="card" id="europe">
+    <h2><span class="num">13</span> <span>Rights in the EEA, UK and Switzerland</span></h2>
+    <p>Subject to the conditions in the law, you have the right to:</p>
+    <ul>
+      <li>Ask for access to your personal data and receive a copy</li>
+      <li>Have inaccurate data corrected</li>
+      <li>Have your data erased</li>
+      <li>Restrict or object to processing, including processing based on legitimate interests</li>
+      <li>Receive data you provided in a portable format</li>
+      <li>Withdraw consent at any time</li>
+      <li>Complain to your local data protection authority</li>
+    </ul>
+    <p>Email us to use these rights. We will respond within one month, unless the law allows an extension. We may need to verify your request first.</p>
+  </section>
+
+  <section class="card" id="us">
+    <h2><span class="num">14</span> <span>Rights in California and other US states</span></h2>
+    <p>Depending on where you live and whether the law applies to us, you may have the right to know about, access, correct, delete or receive a copy of your personal information, to opt out of its sale or of its use for targeted advertising, and not to be treated unfairly for using these rights.</p>
+    <h3>Categories of information</h3>
+    <p>In the terms used by California law, the services in the App may collect identifiers (such as app instance identifiers, IP address and IDFA), internet or other electronic activity (such as app usage and ad interactions), commercial information (such as subscription events) and approximate location. The sources, purposes and recipients are described in the sections above.</p>
+    <h3>Sale and sharing</h3>
+    <p>We do not sell personal information for money. If personalized ads are shown, the data Google AdMob collects may count as “sharing” or “selling” under some state laws, or as targeted advertising. You can opt out by declining or turning off tracking in iOS, and by emailing us with the subject “Do Not Sell or Share My Personal Information”. We do not knowingly sell or share the personal information of anyone under 16.</p>
+    <h3>Making a request</h3>
+    <p>Email us to make a request. You may use an authorized agent, and we may ask for proof of their authority. If we decline your request, you can appeal by replying to our decision.</p>
+  </section>
+
+  <section class="card" id="other-regions">
+    <h2><span class="num">15</span> <span>Rights in other regions</span></h2>
+    <p>Privacy laws in other places, including Brazil, Canada, Australia, India and others, may give you similar rights over your personal information. You can contact us to use the rights that apply to you, and you may also complain to your local privacy regulator.</p>
   </section>
 
   <section class="card" id="children">
-    <h2><span class="num">11</span>Children’s privacy</h2>
-    <p>The app is not directed to children under 13 (or the minimum age in your region), and we do not knowingly collect personal information from them. Where we know a user is a child, we request non-personalized ads only. If you believe a child has provided us information, contact us and we will help resolve it.</p>
+    <h2><span class="num">16</span> <span>Children’s privacy</span></h2>
+    <p>The App is made for a general audience. It is not directed to children under 13, or under the higher minimum age that applies in your country, and we do not knowingly collect personal information from them. If you believe a child has given us personal information, contact us and we will take steps to delete it.</p>
   </section>
 
-  <section class="card" id="rights">
-    <h2><span class="num">12</span>Your rights</h2>
-    <p>Depending on where you live (for example the EEA, UK, or California), you may have rights to access, correct, delete or port your personal data, and to object to or restrict processing. You control on-device data directly, and you can limit analytics and ad data by declining tracking in iOS, using <em>Limit Ad Tracking</em> options, resetting your advertising identifier, or using the consent form where shown. Google also provides tools at <a href="https://myadcenter.google.com" target="_blank" rel="noopener">My Ad Center</a>. We receive only limited, non-identifying analytics data, but if you have a privacy request or question, email us and we’ll respond promptly. If you are in California, we do not “sell” personal information as defined by the CCPA; sharing of advertising identifiers for ads is governed by your tracking choice.</p>
+  <section class="card" id="transfers">
+    <h2><span class="num">17</span> <span>International transfers</span></h2>
+    <p>Google, Apple and other providers may process information in the United States and other countries, where data protection laws may differ from those in your country. Where the law requires it, transfers rely on recognized safeguards, such as adequacy decisions or standard contractual clauses.</p>
+  </section>
+
+  <section class="card" id="security">
+    <h2><span class="num">18</span> <span>Security</span></h2>
+    <p>We limit the information we handle, and rely on iOS protections such as app sandboxing and the Keychain for information on your device. However, no method of storage or transmission is completely secure.</p>
+    <p>Many TVs do not support encrypted connections, so some traffic between your device and TV may travel unencrypted on your local network. We recommend casting only on a private Wi-Fi network that you trust.</p>
+  </section>
+
+  <section class="card" id="third-parties">
+    <h2><span class="num">19</span> <span>Third-party services and links</span></h2>
+    <p>The App works with TVs, websites and services that we do not own or control. We are not responsible for their content or privacy practices, so please read their policies. Third-party names and trademarks belong to their owners, and their mention does not imply endorsement.</p>
   </section>
 
   <section class="card" id="changes">
-    <h2><span class="num">13</span>Changes to this policy</h2>
-    <p>We may update this policy as the app evolves, for example when we add features. The “Last updated” date at the top shows the latest revision. Significant changes will be highlighted in the app or in its App Store release notes.</p>
+    <h2><span class="num">20</span> <span>Changes to this policy</span></h2>
+    <p>We may update this policy when the App, our services or the law changes. We will post the new version on this page and change the date at the top. If a change is significant, we will give clearer notice, such as a message in the App, and ask for your consent where the law requires it.</p>
   </section>
 
-  <section class="card contact" id="contact">
-    <h2 style="justify-content:center"><span class="num">14</span>Contact us</h2>
-    <p>Questions about this Privacy Policy or the app? We’re happy to help.</p>
-    <a class="btn" href="mailto:attiq.ios.developer@gmail.com?subject=TV%20Remote%20Universal%20Control%20Support">attiq.ios.developer@gmail.com</a>
+  <section class="card" id="contact">
+    <h2><span class="num">21</span> <span>Contact us</span></h2>
+    <p>If you have a question, concern or request about this policy or your privacy, please contact us:</p>
+    <address>
+      <strong>Cast TV</strong><br>
+      Email: <a href="mailto:attiq.ios.developer@gmail.com">attiq.ios.developer@gmail.com</a>
+    </address>
   </section>
-
 </main>
 
-<footer>
-  © 2026 TV Remote Universal Control. All trademarks belong to their respective owners.
-</footer>
+<footer>© 2026 Cast TV. All rights reserved.</footer>
 
 </body>
 </html>
